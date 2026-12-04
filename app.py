@@ -79,7 +79,7 @@ def inject_styles(st) -> None:
         """
         <style>
         .stApp { background: #f5f8f6; }
-        .block-container { max-width: 1180px; padding-top: 2.2rem; }
+        .block-container { max-width: 1180px; padding-top: 5rem; }
         [data-testid="stSidebar"] { background: #102a24; }
         [data-testid="stSidebar"] * { color: #f4fbf7; }
         [data-testid="stSidebar"] button {
